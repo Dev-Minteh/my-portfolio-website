@@ -1,123 +1,5 @@
-
-// import {
-//   SiHtml5,
-//   SiCss3,
-//   SiJavascript,
-//   SiReact,
-//   SiTailwindcss,
-//   SiTypescript,
-// } from "react-icons/si";
-
-// const skills = [
-//   { name: "HTML", level: "Advanced", icon: <SiHtml5 className="text-orange-500 text-3xl" />, color: "bg-green-100 text-green-800" },
-//   { name: "CSS", level: "Advanced", icon: <SiCss3 className="text-blue-500 text-3xl" />, color: "bg-yellow-100 text-yellow-800" },
-//   { name: "JavaScript", level: "Intermediate", icon: <SiJavascript className="text-yellow-400 text-3xl" />, color: "bg-yellow-100 text-yellow-800" },
-//   { name: "React", level: "Advanced", icon: <SiReact className="text-cyan-500 text-3xl" />, color: "bg-blue-100 text-blue-800" },
-//   { name: "Tailwind CSS", level: "Intermediate", icon: <SiTailwindcss className="text-sky-400 text-3xl" />, color: "bg-cyan-100 text-cyan-800" },
-//   { name: "TypeScript", level: "Intermediate", icon: <SiTypescript className="text-blue-600 text-3xl" />, color: "bg-red-100 text-red-800" },
-// ];
-
-// export default function Skills() {
-//   return (
-//     <section id="skills" className="py-20 px-4 sm:px-12 bg-gray-50" data-aos="fade-up">
-//   <div className="max-w-6xl mx-auto">
-//     <h2 className="text-3xl font-bold mb-10 text-blue-600 text-center">My Skills</h2>
-
-//     <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
-//       {skills.map((skill, i) => (
-//         <div
-//           key={i}
-//           className="p-5 rounded-xl shadow-lg text-center hover:shadow-lg hover:scale-105 transition duration-300 ease-in-out"
-//         >
-//           <div className="mb-3 flex justify-center">{skill.icon}</div>
-//           <h3 className="text-lg font-semibold text-gray-800 mb-2">{skill.name}</h3>
-//           <span
-//             className={`text-sm px-3 py-1 rounded-full font-medium ${skill.color}`}
-//           >
-//             {skill.level}
-//           </span>
-//         </div>
-//       ))}
-//     </div>
-//   </div>
-// </section>
-
-//   );
-// }
-
-
-
-// import {
-//   SiHtml5,
-//   SiCss3,
-//   SiJavascript,
-//   SiReact,
-//   SiTailwindcss,
-//   SiTypescript,
-// } from "react-icons/si";
-// import Tilt from "react-parallax-tilt";
-
-// const skills = [
-//   { name: "HTML", level: 100, icon: <SiHtml5 className="text-orange-500 text-3xl" />, color: "from-orange-400 to-orange-600" },
-//   { name: "CSS", level: 100, icon: <SiCss3 className="text-blue-500 text-3xl" />, color: "from-blue-400 to-blue-600" },
-//   { name: "JavaScript", level: 80, icon: <SiJavascript className="text-yellow-400 text-3xl" />, color: "from-yellow-400 to-yellow-600" },
-//   { name: "React", level: 90, icon: <SiReact className="text-cyan-500 text-3xl" />, color: "from-cyan-400 to-cyan-600" },
-//   { name: "Tailwind CSS", level: 75, icon: <SiTailwindcss className="text-sky-400 text-3xl" />, color: "from-sky-400 to-sky-600" },
-//   { name: "TypeScript", level: 75, icon: <SiTypescript className="text-blue-600 text-3xl" />, color: "from-blue-600 to-blue-800" },
-// ];
-
-// export default function Skills() {
-//   return (
-//     <section id="skills" className="py-20 px-4 sm:px-12 bg-gray-50 relative overflow-hidden" data-aos="fade-up">
-//       {/* Floating Background Circles */}
-//       <div className="absolute top-0 left-0 w-40 h-40 bg-blue-200 rounded-full opacity-10 -z-10"></div>
-//       <div className="absolute bottom-0 right-0 w-60 h-60 bg-pink-200 rounded-full opacity-10 -z-10"></div>
-
-//       <div className="max-w-6xl mx-auto">
-//         <h2 className="text-3xl font-bold mb-12 text-blue-600 text-center">My Skills</h2>
-
-//         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8">
-//           {skills.map((skill, i) => (
-//             <Tilt key={i} tiltMaxAngleX={10} tiltMaxAngleY={10} className="transition-transform duration-300">
-//               <div className="p-6 rounded-xl shadow-lg text-center hover:shadow-2xl hover:scale-105 transition-all duration-300 ease-in-out relative bg-white">
-                
-//                 {/* Icon */}
-//                 <div className="mb-3 flex justify-center group relative">
-//                   {skill.icon}
-//                   {/* Tooltip */}
-//                   <div className="absolute bottom-full mb-2 hidden group-hover:block bg-gray-800 text-white text-xs px-2 py-1 rounded">
-//                     {skill.level}% proficiency
-//                   </div>
-//                 </div>
-
-//                 {/* Name */}
-//                 <h3 className="text-lg font-semibold text-gray-800 mb-3">{skill.name}</h3>
-
-//                 {/* Gradient Badge */}
-//                 <span
-//                   className={`text-sm px-3 py-1 rounded-full font-medium bg-gradient-to-r ${skill.color} text-white mb-3 inline-block`}
-//                 >
-//                   {skill.level >= 90 ? "Advanced" : skill.level >= 75 ? "Intermediate" : "Beginner"}
-//                 </span>
-
-//                 <div className="relative h-2 w-full bg-gray-200 rounded-full overflow-hidden">
-//                   <div
-//                     className="absolute h-full bg-gradient-to-r from-green-400 to-blue-500 rounded-full animate-fill"
-//                     style={{ width: `${skill.level}%`, transition: "width 1s ease-in-out" }}
-//                   ></div>
-//                 </div>
-
-//               </div>
-//             </Tilt>
-//           ))}
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
-
 import { useState } from 'react';
-import { Code2, Layers, Wrench } from 'lucide-react';
+import { Code2, Database, Layers, Wrench } from 'lucide-react';
 import {
   SiHtml5,
   SiCss3,
@@ -127,62 +9,163 @@ import {
   SiTypescript,
   SiGithub,
   SiNextdotjs,
+  SiNodedotjs,
+  SiExpress,
+  SiPrisma,
+  SiPostgresql,
+  SiGit,
+  SiDocker,
+  SiPostman,
+  SiVercel,
+  SiBootstrap,
 } from "react-icons/si";
+
 const skills = [
-  { 
-    name: "HTML", 
-    level: 100, 
+  {
+    name: "HTML",
+    level: 95,
     category: "core",
-    icon:  <SiHtml5 className="text-orange-500 text-5xl" />
+    icon: <SiHtml5 className="text-orange-500 text-5xl" />
   },
-  { 
-    name: "CSS", 
-    level: 100, 
+  {
+    name: "CSS",
+    level: 95,
     category: "core",
-    icon:  <SiCss3 className="text-blue-500 text-5xl" />,
+    icon: <SiCss3 className="text-blue-500 text-5xl" />,
   },
-  { 
-    name: "JavaScript", 
-    level: 80, 
+  {
+    name: "JavaScript",
+    level: 85,
     category: "core",
-    icon: <SiJavascript className="text-yellow-400 text-5xl" /> 
+    icon: <SiJavascript className="text-yellow-400 text-5xl" />
   },
-  { 
-    name: "React", 
-    level: 90, 
-    category: "framework",
-    icon:  <SiReact className="text-cyan-500 text-5xl" />
-  },
-  { 
-    name: "Next", 
-    level: 90, 
-    category: "framework",
-    icon:  <SiNextdotjs className="text-black dark:text-white text-5xl" />
-  },
-  { 
-    name: "Tailwind CSS", 
-    level: 90, 
-    category: "framework",
-    icon:  <SiTailwindcss className="text-sky-400 text-5xl" />,
-  },
-  { 
-    name: "TypeScript", 
-    level: 75, 
+  {
+    name: "TypeScript",
+    level: 85,
     category: "core",
     icon: <SiTypescript className="text-blue-600 text-5xl" />
   },
-  { 
-    name: "Github", 
-    level: 75, 
+  {
+    name: "React",
+    level: 90,
+    category: "framework",
+    icon: <SiReact className="text-cyan-500 text-5xl" />
+  },
+  {
+    name: "Next.js",
+    level: 85,
+    category: "framework",
+    icon: <SiNextdotjs className="text-black dark:text-white text-5xl" />
+  },
+  {
+    name: "React Native",
+    level: 75,
+    category: "framework",
+    icon: <SiReact className="text-cyan-400 text-5xl" />
+  },
+  {
+    name: "Tailwind CSS",
+    level: 90,
+    category: "framework",
+    icon: <SiTailwindcss className="text-sky-400 text-5xl" />,
+  },
+  {
+    name: "Bootstrap",
+    level: 75,
+    category: "framework",
+    icon: <SiBootstrap className="text-purple-500 text-5xl" />
+  },
+  {
+    name: "Node.js",
+    level: 85,
+    category: "backend",
+    icon: <SiNodedotjs className="text-green-500 text-5xl" />
+  },
+  {
+    name: "Express.js",
+    level: 85,
+    category: "backend",
+    icon: <SiExpress className="text-zinc-300 text-5xl" />
+  },
+  {
+    name: "SQL",
+    level: 80,
+    category: "backend",
+    icon: <SiPostgresql className="text-sky-500 text-5xl" />
+  },
+  {
+    name: "Prisma ORM",
+    level: 80,
+    category: "backend",
+    icon: <SiPrisma className="text-zinc-200 text-5xl" />
+  },
+  {
+    name: "Git",
+    level: 85,
     category: "tools",
-    icon: <SiGithub className='text-white text-5xl'/>
-  }
+    icon: <SiGit className="text-orange-500 text-5xl" />
+  },
+  {
+    name: "GitHub",
+    level: 85,
+    category: "tools",
+    icon: <SiGithub className="text-white text-5xl" />
+  },
+  {
+    name: "Docker",
+    level: 75,
+    category: "tools",
+    icon: <SiDocker className="text-blue-400 text-5xl" />
+  },
+  {
+    name: "Postman",
+    level: 75,
+    category: "tools",
+    icon: <SiPostman className="text-orange-400 text-5xl" />
+  },
+  {
+    name: "Vercel",
+    level: 80,
+    category: "tools",
+    icon: <SiVercel className="text-white text-5xl" />
+  },
+  {
+    name: "REST API Development",
+    level: 80,
+    category: "backend",
+    icon: <Code2 className="text-emerald-400 text-5xl" />
+  },
+  {
+    name: "Responsive Design",
+    level: 90,
+    category: "core",
+    icon: <Layers className="text-indigo-400 text-5xl" />
+  },
+  {
+    name: "Code Review",
+    level: 75,
+    category: "tools",
+    icon: <Wrench className="text-zinc-300 text-5xl" />
+  },
+  {
+    name: "Testing & Debugging",
+    level: 75,
+    category: "tools",
+    icon: <Wrench className="text-amber-400 text-5xl" />
+  },
+  {
+    name: "Agentic Engineering",
+    level: 75,
+    category: "tools",
+    icon: <Code2 className="text-purple-400 text-5xl" />
+  },
 ];
 
 const categories = [
   { id: 'all', label: 'All Skills', icon: <Layers className="w-4 h-4" /> },
   { id: 'core', label: 'Core', icon: <Code2 className="w-4 h-4" /> },
   { id: 'framework', label: 'Frameworks', icon: <Layers className="w-4 h-4" /> },
+  { id: 'backend', label: 'Backend', icon: <Database className="w-4 h-4" /> },
   { id: 'tools', label: 'Tools', icon: <Wrench className="w-4 h-4" /> }
 ];
 
@@ -217,8 +200,8 @@ export default function Skills() {
             Skills & Technologies
           </h2>
           <p className="text-zinc-400 text-lg max-w-2xl">
-            Tools and technologies I work with to build modern web applications. 
-            Always learning and expanding my toolkit.
+            Tools and technologies I use to build responsive, maintainable web applications.
+            Always learning and expanding my full-stack toolkit.
           </p>
         </div>
 

@@ -1,271 +1,3 @@
-// import { FiMail, FiUser, FiMessageSquare} from "react-icons/fi";
-
-
-// export default function Contact() {
-//   return (
-//     <section className="py-20 bg-gray-100 relative overflow-hidden" data-aos="fade-up">
-//       {/* Floating Background Circles */}
-//       <div className="absolute top-0 left-0 w-40 h-40 bg-blue-200 rounded-full opacity-10 -z-10"></div>
-//       <div className="absolute bottom-0 right-0 w-60 h-60 bg-pink-200 rounded-full opacity-10 -z-10"></div>
-
-//       <div className="max-w-5xl mx-auto px-4">
-//         <h2 className="text-3xl font-bold mb-6 text-center text-blue-500">Contact Me</h2>
-//         <p className="mb-10 text-center text-gray-700">
-//           Let’s work together! Drop me a message and I’ll get back to you as soon as possible.
-//         </p>
-
-//         <div className="grid md:grid-cols-2 gap-12 items-center">
-//           {/* Left side decorative / info */}
-//           <div className="hidden md:flex flex-col space-y-6">
-//             <div className="bg-gradient-to-r from-blue-400 to-cyan-500 text-white p-6 rounded-xl shadow-lg">
-//               <h3 className="text-xl font-semibold mb-2">Email Me</h3>
-//               <p className="flex items-center gap-2"><FiMail /> latehminteh@gmail.com</p>
-//             </div>
-//             <div className="bg-gradient-to-r from-pink-400 to-purple-500 text-white p-6 rounded-xl shadow-lg">
-//               <h3 className="text-xl font-semibold mb-2">Message Me</h3>
-//               <p className="flex items-center gap-2"><FiMessageSquare /> I respond fast!</p>
-//             </div>
-//           </div>
-
-//           {/* Form */}
-//           <form className="space-y-6 bg-white p-8 rounded-2xl shadow-xl">
-//             <div className="relative">
-//               <input
-//                 type="text"
-//                 placeholder="Your Name"
-//                 className="w-full p-4 rounded-lg border-2 border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-all"
-//               />
-//               <FiUser className="absolute top-1/2 right-4 -translate-y-1/2 text-gray-400" />
-//             </div>
-
-//             <div className="relative">
-//               <input
-//                 type="email"
-//                 placeholder="Your Email"
-//                 className="w-full p-4 rounded-lg border-2 border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-all"
-//               />
-//               <FiMail className="absolute top-1/2 right-4 -translate-y-1/2 text-gray-400" />
-//             </div>
-
-//             <div className="relative">
-//               <textarea
-//                 placeholder="Your Message"
-//                 className="w-full p-4 rounded-lg border-2 border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-all"
-//                 rows={5}
-//               />
-//               <FiMessageSquare className="absolute top-2 right-4 text-gray-400" />
-//             </div>
-
-//             <button className="w-full py-4 bg-gradient-to-r from-blue-400 to-cyan-500 text-white font-semibold rounded-lg shadow-lg hover:scale-105 transition-transform">
-//               Send Message
-//             </button>
-//           </form>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
-
-// import { useState } from 'react';
-// import { Mail, MessageSquare, Send, MapPin, Github, Linkedin, CheckCircle } from 'lucide-react';
-
-// export default function Contact() {
-//   const [formData, setFormData] = useState({
-//     name: '',
-//     email: '',
-//     message: ''
-//   });
-//   const [submitted, setSubmitted] = useState(false);
-
-//   const handleSubmit = (e) => {
-//     e.preventDefault();
-//     // Simulate form submission
-//     setSubmitted(true);
-//     setTimeout(() => {
-//       setSubmitted(false);
-//       setFormData({ name: '', email: '', message: '' });
-//     }, 3000);
-//   };
-
-//   const handleChange = (e) => {
-//     setFormData({
-//       ...formData,
-//       [e.target.name]: e.target.value
-//     });
-//   };
-
-//   const contactInfo = [
-//     {
-//       icon: <Mail className="w-5 h-5" />,
-//       label: 'Email',
-//       value: 'latehminteh@gmail.com',
-//       link: 'mailto:latehminteh@gmail.com'
-//     },
-//     {
-//       icon: <MapPin className="w-5 h-5" />,
-//       label: 'Location',
-//       value: 'Banjul, Gambia',
-//       link: null
-//     },
-//     {
-//       icon: <Github className="w-5 h-5" />,
-//       label: 'GitHub',
-//       value: '@Dev-Minteh',
-//       link: 'https://github.com/Dev-Minteh'
-//     },
-//     {
-//       icon: <Linkedin className="w-5 h-5" />,
-//       label: 'LinkedIn',
-//       value: 'Connect with me',
-//       link: 'https://linkedin.com/in/yourusername'
-//     }
-//   ];
-
-//   return (
-//     <section id="contact" className="relative py-32 bg-black border-t border-zinc-900">
-//       {/* Background */}
-//       <div className="absolute inset-0">
-//         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl"></div>
-//       </div>
-
-//       <div className="relative max-w-7xl mx-auto px-6">
-//         {/* Section Header */}
-//         <div className="mb-16 text-center">
-//           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-zinc-800 bg-zinc-900/50 mb-4">
-//             <MessageSquare className="w-4 h-4 text-emerald-400" />
-//             <span className="text-xs text-zinc-400 font-medium">Get in touch</span>
-//           </div>
-//           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-//             Let's Work Together
-//           </h2>
-//           <p className="text-zinc-400 text-lg max-w-2xl mx-auto">
-//             Have a project in mind or just want to chat? Drop me a message and I'll get back to you as soon as possible.
-//           </p>
-//         </div>
-
-//         <div className="grid lg:grid-cols-5 gap-12 max-w-6xl mx-auto">
-//           {/* Left - Contact Info */}
-//           <div className="lg:col-span-2 space-y-6">
-//             {/* Quick Info Cards */}
-//             <div className="space-y-4">
-//               {contactInfo.map((info, i) => (
-//                 <div key={i} className="p-5 rounded-xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors">
-//                   <div className="flex items-start gap-4">
-//                     <div className="w-11 h-11 rounded-lg bg-zinc-800 flex items-center justify-center text-emerald-400 flex-shrink-0">
-//                       {info.icon}
-//                     </div>
-//                     <div className="flex-1 min-w-0">
-//                       <div className="text-xs text-zinc-500 mb-1">{info.label}</div>
-//                       {info.link ? (
-//                         <a 
-//                           href={info.link}
-//                           target="_blank"
-//                           rel="noopener noreferrer"
-//                           className="text-white font-medium hover:text-emerald-400 transition-colors break-all"
-//                         >
-//                           {info.value}
-//                         </a>
-//                       ) : (
-//                         <div className="text-white font-medium">{info.value}</div>
-//                       )}
-//                     </div>
-//                   </div>
-//                 </div>
-//               ))}
-//             </div>
-
-//             {/* Availability Badge */}
-//             <div className="p-6 rounded-xl border border-emerald-800/30 bg-emerald-950/30">
-//               <div className="flex items-center gap-3 mb-2">
-//                 <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></div>
-//                 <span className="text-emerald-400 font-semibold">Available for work</span>
-//               </div>
-//               <p className="text-zinc-400 text-sm">
-//                 Currently open to freelance projects and full-time opportunities.
-//               </p>
-//             </div>
-//           </div>
-
-//           {/* Right - Contact Form */}
-//           <div className="lg:col-span-3">
-//             <form onSubmit={handleSubmit} className="p-8 rounded-2xl border border-zinc-800 bg-zinc-900/30 space-y-6">
-//               {submitted ? (
-//                 <div className="py-20 text-center">
-//                   <div className="w-16 h-16 rounded-full bg-emerald-400/10 flex items-center justify-center mx-auto mb-4">
-//                     <CheckCircle className="w-8 h-8 text-emerald-400" />
-//                   </div>
-//                   <h3 className="text-2xl font-bold text-white mb-2">Message Sent!</h3>
-//                   <p className="text-zinc-400">Thanks for reaching out. I'll get back to you soon.</p>
-//                 </div>
-//               ) : (
-//                 <>
-//                   {/* Name Input */}
-//                   <div>
-//                     <label className="block text-sm font-medium text-zinc-400 mb-2">
-//                       Your Name
-//                     </label>
-//                     <input
-//                       type="text"
-//                       name="name"
-//                       value={formData.name}
-//                       onChange={handleChange}
-//                       required
-//                       placeholder="John Doe"
-//                       className="w-full px-4 py-3 rounded-lg bg-zinc-800/50 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400 transition-colors"
-//                     />
-//                   </div>
-
-//                   {/* Email Input */}
-//                   <div>
-//                     <label className="block text-sm font-medium text-zinc-400 mb-2">
-//                       Your Email
-//                     </label>
-//                     <input
-//                       type="email"
-//                       name="email"
-//                       value={formData.email}
-//                       onChange={handleChange}
-//                       required
-//                       placeholder="john@example.com"
-//                       className="w-full px-4 py-3 rounded-lg bg-zinc-800/50 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400 transition-colors"
-//                     />
-//                   </div>
-
-//                   {/* Message Textarea */}
-//                   <div>
-//                     <label className="block text-sm font-medium text-zinc-400 mb-2">
-//                       Your Message
-//                     </label>
-//                     <textarea
-//                       name="message"
-//                       value={formData.message}
-//                       onChange={handleChange}
-//                       required
-//                       placeholder="Tell me about your project..."
-//                       rows={6}
-//                       className="w-full px-4 py-3 rounded-lg bg-zinc-800/50 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400 transition-colors resize-none"
-//                     />
-//                   </div>
-
-//                   {/* Submit Button */}
-//                   <button
-//                     type="submit"
-//                     className="w-full px-7 py-3.5 bg-white text-black rounded-lg font-medium hover:bg-zinc-100 transition-colors flex items-center justify-center gap-2"
-//                   >
-//                     <Send className="w-5 h-5" />
-//                     Send Message
-//                   </button>
-//                 </>
-//               )}
-//             </form>
-//           </div>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
-
-// ...existing code...
 import { useState, useEffect } from "react";
 import {
   Mail,
@@ -282,12 +14,13 @@ export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [loading, setLoading] = useState(false);
   const [sent, setSent] = useState(false);
+  const [error, setError] = useState("");
   const [copied, setCopied] = useState("");
   const contactInfo = [
     { icon: <Mail className="w-5 h-5" />, label: "Email", value: "latehminteh@gmail.com", link: "mailto:latehminteh@gmail.com" },
     { icon: <MapPin className="w-5 h-5" />, label: "Location", value: "Banjul, Gambia", link: null },
     { icon: <Github className="w-5 h-5" />, label: "GitHub", value: "@Dev-Minteh", link: "https://github.com/Dev-Minteh" },
-    { icon: <Linkedin className="w-5 h-5" />, label: "LinkedIn", value: "Connect with me", link: "https://linkedin.com/in/yourusername" },
+    { icon: <Linkedin className="w-5 h-5" />, label: "LinkedIn", value: "Connect with me", link: "https://www.linkedin.com/in/modou-lamin-minteh" },
   ];
 
   useEffect(() => {
@@ -312,14 +45,52 @@ export default function Contact() {
   async function handleSubmit(e) {
     e.preventDefault();
     if (!form.name || !form.email || !form.message) return;
+
     setLoading(true);
-    // simulate send
-    setTimeout(() => {
-      setLoading(false);
+    setError("");
+
+    try {
+      const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+
+      if (!accessKey) {
+        throw new Error("The contact form is not configured yet. Add the Web3Forms access key to the project environment.");
+      }
+
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json",
+        },
+        body: JSON.stringify({
+          access_key: accessKey,
+          name: form.name,
+          email: form.email,
+          message: form.message,
+          subject: "New portfolio message",
+          from_name: "Portfolio Contact Form",
+          replyto: form.email,
+        }),
+      });
+
+      const result = await response.json().catch(() => null);
+
+      if (!response.ok || result?.success === false) {
+        throw new Error(result?.message || "Unable to send message");
+      }
+
       setSent(true);
       setForm({ name: "", email: "", message: "" });
       setTimeout(() => setSent(false), 2800);
-    }, 1200);
+    } catch (submissionError) {
+      setError(
+        submissionError instanceof Error
+          ? submissionError.message
+          : "Your message could not be sent. Please try again or email latehminteh@gmail.com directly."
+      );
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -462,6 +233,8 @@ export default function Contact() {
                     />
                   </div>
 
+                  {error && <div className="text-red-500 text-sm">{error}</div>}
+
                   <div className="flex gap-3">
                     <button
                       type="submit"
@@ -489,5 +262,4 @@ export default function Contact() {
     </section>
   );
 }
-// ...existing code...
 

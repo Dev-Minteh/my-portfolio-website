@@ -10,3 +10,19 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Contact Form Setup
+
+The contact form uses Web3Forms to deliver submissions to Gmail.
+
+1. Create a free access key at https://web3forms.com/ using `latehminteh@gmail.com`.
+2. Copy `.env.example` to `.env.local`.
+3. Set:
+
+```text
+VITE_WEB3FORMS_ACCESS_KEY=your_web3forms_access_key
+```
+
+4. Restart the Vite development server.
+
+The `.env.local` file is ignored by Git and is not committed.
